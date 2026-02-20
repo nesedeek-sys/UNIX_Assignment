@@ -1,0 +1,9 @@
+*_genotypes.txt
+transposed_*.txt
+sorted_*.txt
+*_joined.txt
+temp.txt
+header.txt
+*.tar.gz
+DS_Store
+*.swp
